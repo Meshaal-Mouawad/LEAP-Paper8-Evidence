@@ -1,36 +1,49 @@
 # LEAP Paper 8 — Research Evidence and Replication
 
-## Which RFC Corrections Counted Then? Reconstructing Historical Verification References
+## Limits of recovering historical RFC errata approvals from later registries
 
 Author: Meshaal Obaid Mouawad
+
 Institution: Mississippi State University
-Journal: Science of Computer Programming
-Article type: Research Paper
-Submitted: November 24, 2026
+
+Journal: Journal of Computer Languages (COLA)
+
+Article type: Research Article
 
 ## Research materials
 
-- [Final submitted manuscript](manuscript/LEAP_Paper8_Final_Manuscript.pdf)
-- [Supplementary material](supplementary/LEAP_Paper8_Supplementary_Material.zip)
-- Harvard Dataverse: https://doi.org/10.7910/DVN/DC2FOK
+- [Complete replication addendum](supplementary/Paper8_COLA_R1_Replication_Addendum.zip)
+- [Replication instructions](supplementary/Replication_README.txt)
+- [Harvard Dataverse](https://doi.org/10.7910/DVN/DC2FOK)
+
+## Research contribution
+
+This study quantifies the limits of reconstructing historical
+RFC errata approval sets from later registry records.
+
+The research materials support historical registry comparisons,
+archived publisher-page comparisons, minimum-error analyses,
+versioned specification evidence, and fixed-input Python
+experiments.
 
 ## Reproducibility
 
-The supplementary archive contains historical RFC records,
-publisher-page evidence, experimental results, source code,
-figure data and reproduction instructions.
+The replication addendum contains the archived inputs,
+computational methods, independent computational checks,
+numerical outputs, and execution instructions supporting
+the current manuscript.
 
-Earlier supporting archival analyses are retained in
-the analysis, code and data directories.
+Earlier research evidence is retained for scientific provenance.
 
 ## Attribution
 
-Meshaal Obaid Mouawad is the sole manuscript author.
+Meshaal Obaid Mouawad is the manuscript author.
+
 Hazem Alkhaiat is credited for data collection in the
 supporting archival research.
 
-## Release status
+## Publication status
 
-Manuscript submitted on November 24, 2026.
-The final research supplement is available in this repository.
-Dataverse synchronization remains pending confirmation.
+Submitted to the Journal of Computer Languages.
+
+The Harvard Dataverse record is currently under review.
